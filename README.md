@@ -257,6 +257,7 @@ Because of the nature of VBA, many libraries do not work on all Operating System
 - [![p_win]](#-) [![p_nom]](#-) [![a_all]](#-) [![o_by]](#- 'Jaafar Tribak') [Iterating the ROT](https://www.mrexcel.com/board/threads/how-to-target-instances-of-excel.1118789/page-2#post-5395037) - An example of iterating the Running Object Table (ROT) to find Excel Workbook instances.
 - [![p_win]](#-) [![p_nom]](#-) [![a_all]](#-) [![o_by]](#- 'Jaafar Tribak') [Iterating Excel Instances via IAccessible](https://www.mrexcel.com/board/threads/how-to-target-instances-of-excel.1118789/page-2#post-5395519) - In some cases Excel instances aren't registered to the ROT. The Excel application however implements `IAccessible`, which not only can be used to automate the UI, but can also be used to obtain the Excel Instance from a hwnd.
 - [![p_win]](#-) [![p_nom]](#-) [![a_xl]](#-) [![o_by]](#- 'Jaafar Tribak') [Excel Screen Reader](https://www.mrexcel.com/board/threads/excel-screen-reader-upon-navigating-with-the-mouse-with-vba-alone.1162338/) - Not only an example of UI Automation, but also an example of using SAPI to do text to speech.
+- [![p_win]](#-) [![p_nom]](#-) [![a_pp]](#-) [![o_by]](#- 'Krocean') ![GHStars](https://img.shields.io/github/stars/Krocean/PPHTML-BD?style&logo=github&label) [PPHTML-BD WebView2 host](https://github.com/Krocean/PPHTML-BD/blob/main/scripts/vba/modWv2.bas) – Hosts Edge WebView2 in the PowerPoint slide show from plain VBA: `DispCallFunc` vtable calls and hand-built COM callbacks.
 
 <!-- ### VBE UI -->
 
